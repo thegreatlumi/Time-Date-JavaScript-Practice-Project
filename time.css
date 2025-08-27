@@ -17,9 +17,6 @@ body{
     background-color: black;
     max-width: 50%;
     color: white;
-    /* margin-left: 25%; */
-    /* margin-bottom: 0.8rem; */
-    /* margin-top: 7rem; */
     height: 25rem;
     border-radius: 3rem;
     margin: 7rem auto 0.8rem auto;
@@ -41,7 +38,6 @@ body{
     font-family: "League Spartan", sans-serif;
     margin-right: 4.5rem ;
     padding: 0.2em 0.2em;
-    /* font-size: 1em; */
     color: black;
     border-radius: 0.2em;
 }
@@ -60,7 +56,6 @@ body{
     margin-left: 4rem;
     margin-top: 1.2rem;
     display: flex;
-    /* justify-content: space-between; */
 }
 
 .image_box{
